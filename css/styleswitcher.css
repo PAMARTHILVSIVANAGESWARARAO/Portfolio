@@ -104,6 +104,8 @@
   .color-3 { background-color: #37b182; } /* green */
   .color-4 { background-color: #1854b4; } /* blue */
   .color-5 { background-color: #f021b2; } /* purple */
+  .color-6 { background-color: #D64850; }
+  .color-7 { background-color: #8F00CC; }
   
   /* ===================== Dark Mode ====================== */
   body.dark {

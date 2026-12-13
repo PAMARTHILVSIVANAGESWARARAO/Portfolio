@@ -1,6 +1,6 @@
 # Portfolio Thumbnail 
 
-![Project4 Thumbnail](images/portofolio/prooject4.png)
+![Project4 Thumbnail](images/portofolio/project4.png)
 
 ## Overview
 

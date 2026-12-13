@@ -16,6 +16,7 @@ https://portfolio-p1zu.onrender.com/
 - Smooth scrolling and active section highlighting
 - About section with biography, personal details, skills, and resume download
 - Services and portfolio/project showcase sections for frontend experience
+- GitHub profile section with live account statistics, follower profiles, and public repositories
 - Contact call-to-action to make it easy for visitors to hire or connect
 - Theme switcher with multiple color skins for a personalized look
 - Dark/light mode toggle for improved accessibility and user preference
